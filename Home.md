@@ -6,10 +6,29 @@
        <td><img src="https://github.com/Taqiul008/Cardio-Tracker_008_011/blob/master/Team%20Members/Md.%20Mominur%20Rahman.jpg"></td>
    </tr>
    <tr>
-       <td>MD. TAQIUL ISLAM<br>Roll:1807008</td>
-<td>MD. MOMINUR RAHMAN<br>Roll:1807011</td>
+       <td>MD. TAQIUL ISLAM<br>Roll: 1807008</td>
+<td>MD. MOMINUR RAHMAN<br>Roll: 1807011</td>
     </tr>
 </tbody></table>
 <h2>Project Part 1: Mock-Up UI Design & UML Diagram</h2>
-* [First Mock-Up UI Design](https://github.com/Taqiul008/Cardio-Tracker_008_011/blob/master/Mockup%20UI%20Design.pdf)
-* [Final Mock-Up UI Design](https://github.com/Taqiul008/Cardio-Tracker_008_011/tree/master/New%20Mock-Up%20UI%20Design)
+<ul>
+<li><a href="https://github.com/Taqiul008/Cardio-Tracker_008_011/blob/master/Mockup%20UI%20Design.pdf">First Mock-Up UI Design</a></li>
+<li><a href="https://github.com/Taqiul008/Cardio-Tracker_008_011/tree/master/New%20Mock-Up%20UI%20Design">Final Mock-Up UI Design</a></li>
+<li><a href="https://github.com/Taqiul008/Cardio-Tracker_008_011/blob/master/UML%20class%20diagram.pdf">UML Class Diagram</a></li>
+</ul>
+<h2>Project Part 2: App Development & Video Demonstration</h2>
+<ul>
+<li><a href="">App Demonstration Video</a></li>
+<li><a href="">Unit Testing Video</a></li>
+<li><a href="">UI Testing Video</a></li>
+<li><a href="">Continuous Integration with Github Actions Video</a></li>
+</ul>
+<h2>Project Part 3: Javadoc</h2>
+<ul>
+<li>
+<p><a href="">Javadoc</a></p>
+</li>
+<li>
+<p><a href="https://github.com/Taqiul008/Cardio-Tracker_008_011/projects/1">Project's TODO LIST</a></p>
+</li>
+</ul>
