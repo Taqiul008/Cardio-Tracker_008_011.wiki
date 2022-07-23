@@ -2,8 +2,8 @@
 <h2>Team Members</h2>
 <table>
    <tbody><tr>
-       <td><img src="https://github.com/Taqiul008/Cardio-Tracker_008_011/blob/master/Team%20Members/Md.%20Taqiul%20Isalm.jpg"></td>
-       <td><img src="https://github.com/Taqiul008/Cardio-Tracker_008_011/blob/master/Team%20Members/Md.%20Mominur%20Rahman.jpg"></td>
+       <td><img src="https://github.com/Taqiul008/Cardio-Tracker_008_011/blob/master/Team%20Members/Md.%20Taqiul%20Isalm.jpg" width="200"></td>
+       <td><img src="https://github.com/Taqiul008/Cardio-Tracker_008_011/blob/master/Team%20Members/Md.%20Mominur%20Rahman.jpg" width="200"></td>
    </tr>
    <tr>
        <td>MD. TAQIUL ISLAM<br>Roll: 1807008</td>
