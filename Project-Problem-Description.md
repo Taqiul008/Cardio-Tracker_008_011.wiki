@@ -1,3 +1,12 @@
+<p><h2>Learning Objectives</h2><br>
+&bull; Solve a problem by constructing a simple, interactive application using Android and Java.<br>
+&bull; Document an object-oriented design in Unified Modeling Language (UML).<br>
+&bull; UI design mockup by designing the activity screens of your app in advance.<br>
+&bull; Work collaboratively using git and GitHub.<br>
+&bull; Create Documentation using Javadoc and host it using github.io<br>
+&bull; Create documentation and user guide using README file and GitHub Wiki<br>
+&bull; Write unit tests and intent tests to do rigorous checking of your code and UI.<br>
+&bull; Continuous integration using Travis CI with GitHub.</p>
 <h2>Problem Description</h2>
 <p>
 Consider the situation of someone who needs to monitor their blood pressure and heart rate data.
