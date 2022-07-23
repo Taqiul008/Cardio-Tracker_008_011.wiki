@@ -23,7 +23,7 @@
 <li><a href="">UI Testing Video</a></li>
 <li><a href="">Continuous Integration with Github Actions Video</a></li>
 </ul>
-<h2>Project Part 3: Javadoc</h2>
+<h2>Project Part 3: Github wiki & Javadoc</h2>
 <ul>
 <li>
 <p><a href="">Javadoc</a></p>
