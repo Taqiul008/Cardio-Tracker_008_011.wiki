@@ -1,2 +1,2 @@
-<h2></h2>
-<img src="" alt="Storyboard Sequence">
+<h2>Storyboard sequence for the Cardio-Tracker App</h2>
+<img src="https://github.com/Taqiul008/Cardio-Tracker_008_011/blob/master/Storyboard%20Sequence/Storyboard%20Sequence.jpg" alt="Storyboard Sequence">
