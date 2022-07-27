@@ -21,7 +21,7 @@
 <li><a href="">App Demonstration Video</a></li>
 <li><a href="">Unit Testing Video</a></li>
 <li><a href="">UI Testing Video</a></li>
-<li><a href="">Continuous Integration with Github Actions Video</a></li>
+<li><a href="https://youtu.be/dHpvKQf-Q0g">Continuous Integration with Github Actions Video</a></li>
 </ul>
 <h2>Project Part 3: Github wiki & Javadoc</h2>
 <ul>
