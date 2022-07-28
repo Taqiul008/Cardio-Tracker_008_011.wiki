@@ -32,5 +32,7 @@
 ## Md. Taqiul Islam (Roll: 1807008)
 * Created Github Wiki.
 * Created Readme Page.
+* Hosted Javadoc on github.io
 ## Md. Mominur Rahman (Roll: 1807011)
+* Created Javadoc.
 * Contributed To Github Wiki.
