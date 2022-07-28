@@ -31,6 +31,6 @@
 # Part 3
 ## Md. Taqiul Islam (Roll: 1807008)
 * Created Github Wiki.
-* Created Reademe Page.
+* Created Readme Page.
 ## Md. Mominur Rahman (Roll: 1807011)
 * Contributed To Github Wiki.
