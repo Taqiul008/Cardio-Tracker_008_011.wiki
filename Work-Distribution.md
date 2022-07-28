@@ -19,8 +19,8 @@
 * Created App Demonstration Video.
 * Created Continuous Integration with Github Actions Video.
 ## Md. Mominur Rahman (Roll: 1807011)
-* Created Splash Screen.
 * Created Android Studio Project.
+* Created Splash Screen.
 * Created addData Java Class.
 * Created Manager Java Class.
 * Intent Tests.
