@@ -21,9 +21,9 @@
 <li><a href="">App Demonstration Video</a></li>
 <li><a href="https://youtu.be/4nLN9LA767M">Unit Testing Video</a></li>
 <li><a href="">UI Testing Video</a></li>
-<li><a href="https://youtu.be/8BFGbGp3NKQ">Continuous Integration with Github Actions Video</a></li>
+<li><a href="https://youtu.be/8BFGbGp3NKQ">Continuous Integration with GitHub Actions Video</a></li>
 </ul>
-<h2>Project Part 3: Github wiki & Javadoc</h2>
+<h2>Project Part 3: GitHub wiki & Javadoc</h2>
 <ul>
 <li>
 <p><a href="">Javadoc</a></p>
@@ -31,4 +31,6 @@
 <li>
 <p><a href="https://github.com/Taqiul008/Cardio-Tracker_008_011/projects/1">Project's TODO LIST</a></p>
 </li>
+<li><p><a href="https://github.com/Taqiul008/Cardio-Tracker_008_011/wiki">GitHub Wiki</p></li>
+<li><p><a href="https://github.com/Taqiul008/Cardio-Tracker_008_011#readme">Readme Page</p></li>
 </ul>
